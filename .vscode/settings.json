@@ -1,0 +1,4 @@
+{
+  "python.defaultInterpreterPath": "${workspaceFolder}/ML_service/.venv/bin/python",
+  "python.analysis.extraPaths": ["${workspaceFolder}/ML_service"]
+}
